@@ -1,0 +1,35 @@
+/* Main styles for offline use */
+@import url('boxicons.min.css');
+@import url('all.min.css');
+
+/* Poppins font fallback */
+@font-face {
+    font-family: 'Poppins';
+    src: local('Arial');
+    font-weight: 200;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: local('Arial');
+    font-weight: 300;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: local('Arial');
+    font-weight: 400;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: local('Arial');
+    font-weight: 500;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: local('Arial');
+    font-weight: 600;
+}
+@font-face {
+    font-family: 'Poppins';
+    src: local('Arial');
+    font-weight: 700;
+}

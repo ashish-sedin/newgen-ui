@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!-- Website - www.codingnepalweb.com -->
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Balmer Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Boxicons CDN Link -->
+    <link href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+  <body>
+    
+    <section class="home-section">
+      <nav>
+        <div class="">
+          <span class="dashboard"><img src="images/image15.png"></span>
+        </div>
+        
+        <div class="profile-details">
+          <img src="images/profile.jpg" alt="" />
+          <h3 class="admin_name">Aron Chavez<span style="display: block; font-size: 12px;">Admin</span></h3>
+          <i class="bx bx-chevron-down"></i>
+        </div>
+      </nav>
+        
+        
+
+      <div class="home-content">
+          <div class="sidebar">
+      
+      <ul class="nav-links">
+        <li>
+          <a href="#" class="active">
+            <i class="bx bx-home"></i>
+            <span class="links_name">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="bx bx-file"></i>
+            <span class="links_name">Reports</span>
+          </a>
+        </li>
+        <li>
+          <a href="#">
+            <i class="bx bx-search-alt"></i>
+            <span class="links_name">Search</span>
+          </a>
+        </li>
+          <li>
+          <a href="#" class="sidebar-button">
+            <i class="bx bx-menu sidebarBtn"></i>
+          <span class="dashboard">Collapse View</span>
+          </a>
+        </li>
+        
+      </ul>
+              
+        <div >
+          
+        </div>
+    </div>
+          
+          
+        <section class="content-section">
+        
+
+            
+        <div class="eoffice-boxes">
+          <div class="box box-active">
+                <div class="">
+                  <div class="head">Created By</div>
+                    <span>12</span>
+                </div>
+          </div>
+          <div class="box">
+                <div class="">
+                  <div class="head">My Inbox</div>
+                    <span>9</span>
+                </div>
+          </div>
+          <div class="box">
+                <div class="">
+                  <div class="head">Sent Items</div>
+                    <span>10</span>
+                </div>
+          </div>
+          <div class="box">
+                <div class="">
+                  <div class="head">Draft</div>
+                    <span>8</span>
+                </div>
+          </div>
+            
+        </div>
+            
+            
+            
+            </section>  
+            
+            
+      </div>
+    </section>
+
+    <script>
+      let sidebar = document.querySelector(".sidebar");
+      let sidebarBtn = document.querySelector(".sidebarBtn");
+      sidebarBtn.onclick = function () {
+        sidebar.classList.toggle("active");
+        if (sidebar.classList.contains("active")) {
+          sidebarBtn.classList.replace("bx-menu", "bx-menu-alt-right");
+        } else sidebarBtn.classList.replace("bx-menu-alt-right", "bx-menu");
+      };
+    </script>
+  </body>
+</html>
